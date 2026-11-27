@@ -1,0 +1,179 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "if": {"mobility.ramp_available": "True", "visual.contrast_good": "True"},
+      "then": {"accessibility.overall": "True"},
+      "priority": "Low",
+      "explanation": "Ramp and good contrast improve overall accessibility."
+    },
+    {
+      "id": "R2",
+      "if": {"mobility.elevator_missing": "True"},
+      "then": {"accessibility.overall": "False"},
+      "priority": "High",
+      "explanation": "Missing elevator blocks accessibility for mobility-impaired users."
+    },
+    {
+      "id": "R3",
+      "if": {"visual.lighting_insufficient": "True"},
+      "then": {"visual.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "Insufficient lighting reduces visual accessibility."
+    },
+    {
+      "id": "R4",
+      "if": {"hearing.sound_amplification": "False"},
+      "then": {"hearing.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "No sound amplification harms hearing accessibility."
+    },
+    {
+      "id": "R5",
+      "if": {"cognitive.signs_clear": "True", "cognitive.instructions_simple": "True"},
+      "then": {"cognitive.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Clear signs and simple instructions aid cognitive accessibility."
+    },
+    {
+      "id": "R6",
+      "if": {"emergency.shelter_provided": "False"},
+      "then": {"emergency.accessible": "False"},
+      "priority": "High",
+      "explanation": "Lack of emergency shelter endangers all users."
+    },
+    {
+      "id": "R7",
+      "if": {"digital.web_accessible": "True"},
+      "then": {"digital.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Web accessibility compliance improves digital accessibility."
+    },
+    {
+      "id": "R8",
+      "if": {"mobility.ramp_available": "False"},
+      "then": {"mobility.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "No ramp reduces mobility accessibility."
+    },
+    {
+      "id": "R9",
+      "if": {"visual.contrast_good": "False"},
+      "then": {"visual.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "Poor contrast harms visual accessibility."
+    },
+    {
+      "id": "R10",
+      "if": {"hearing.sign_language_interpreter": "True"},
+      "then": {"hearing.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Sign language interpreter improves hearing accessibility."
+    },
+    {
+      "id": "R11",
+      "if": {"cognitive.signs_clear": "False"},
+      "then": {"cognitive.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "Unclear signs impede cognitive accessibility."
+    },
+    {
+      "id": "R12",
+      "if": {"digital.alternative_text": "False"},
+      "then": {"digital.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "Missing alt text reduces digital accessibility."
+    },
+    {
+      "id": "R13",
+      "if": {"mobility.ramp_available": "True", "mobility.elevator_missing": "False"},
+      "then": {"mobility.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Ramp present and elevator functional improves mobility accessibility."
+    },
+    {
+      "id": "R14",
+      "if": {"emergency.shelter_provided": "True", "emergency.exit_sign_lit": "True"},
+      "then": {"emergency.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Proper emergency shelter and lit exit signs ensure safety."
+    },
+    {
+      "id": "R15",
+      "if": {"visual.lighting_insufficient": "False", "visual.contrast_good": "True"},
+      "then": {"visual.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Adequate lighting and good contrast make visual access possible."
+    },
+    {
+      "id": "R16",
+      "if": {"hearing.sound_amplification": "True"},
+      "then": {"hearing.accessible": "True"},
+      "priority": "Low",
+      "explanation": "Sound amplification aids hearing accessibility."
+    },
+    {
+      "id": "R17",
+      "if": {"cognitive.instructions_simple": "False"},
+      "then": {"cognitive.accessible": "False"},
+      "priority": "Medium",
+      "explanation": "Complex instructions hinder cognitive accessibility."
+    },
+    {
+      "id": "R18",
+      "if": {"digital.web_accessible": "False"},
+      "then": {"digital.accessible": "False"},
+      "priority": "High",
+      "explanation": "Non‑accessible website reduces digital accessibility."
+    },
+    {
+      "id": "R19",
+      "if": {"mobility.ramp_available": "True", "visual.lighting_insufficient": "True"},
+      "then": {"accessibility.overall": "False"},
+      "priority": "Medium",
+      "explanation": "Even with a ramp, poor lighting can make overall access unsafe."
+    },
+    {
+      "id": "R20",
+      "if": {"emergency.exit_sign_lit": "False"},
+      "then": {"emergency.accessible": "False"},
+      "priority": "High",
+      "explanation": "Unlit exit signs compromise emergency safety."
+    },
+    {
+      "id": "R21",
+      "if": {"visual.contrast_good": "True", "digital.alternative_text": "True"},
+      "then": {"accessibility.overall": "True"},
+      "priority": "Low",
+      "explanation": "Good visual contrast and proper alt text boost overall accessibility."
+    },
+    {
+      "id": "R22",
+      "if": {"hearing.sign_language_interpreter": "False", "hearing.sound_amplification": "False"},
+      "then": {"hearing.accessible": "False"},
+      "priority": "High",
+      "explanation": "Lack of both interpreter and amplification severely damages hearing access."
+    },
+    {
+      "id": "R23",
+      "if": {"cognitive.signs_clear": "True", "cognitive.instructions_simple": "True", "cognitive.accessible": "True"},
+      "then": {"accessibility.overall": "True"},
+      "priority": "Low",
+      "explanation": "When cognitive domain is fully accessible, it pushes overall score up."
+    },
+    {
+      "id": "R24",
+      "if": {"mobility.accessible": "False", "visual.accessible": "False", "hearing.accessible": "False", "cognitive.accessible": "False", "emergency.accessible": "False", "digital.accessible": "False"},
+      "then": {"accessibility.overall": "False"},
+      "priority": "High",
+      "explanation": "All domains failing leads to overall failure."
+    },
+    {
+      "id": "R25",
+      "if": {"mobility.accessible": "True", "visual.accessible": "True", "hearing.accessible": "True", "cognitive.accessible": "True", "emergency.accessible": "True", "digital.accessible": "True"},
+      "then": {"accessibility.overall": "True"},
+      "priority": "Low",
+      "explanation": "All domains passing yields overall success."
+    }
+  ]
+}

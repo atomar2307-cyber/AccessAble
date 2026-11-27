@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142B46" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+  </defs>
+  <!-- Background gradient -->
+  <rect width="800" height="400" fill="url(#bg)" />
+  <!-- University building -->
+  <rect x="200" y="120" width="400" height="200" fill="#FFFFFF" stroke="#0D9488" stroke-width="4" />
+  <polygon points="200,120 400,60 600,120" fill="#0D9488" />
+  <!-- Accessible entrance -->
+  <rect x="380" y="260" width="40" height="60" fill="#0D9488" />
+  <!-- Wheelchair ramp -->
+  <polygon points="340,260 380,260 380,320 340,340" fill="#0D9488" opacity="0.7" />
+  <!-- Wheelchair user -->
+  <circle cx="360" cy="280" r="12" fill="#0D9488" />
+  <line x1="360" y1="292" x2="360" y2="312" stroke="#0D9488" stroke-width="4" />
+  <line x1="360" y1="300" x2="350" y2="310" stroke="#0D9488" stroke-width="4" />
+  <line x1="360" y1="300" x2="370" y2="310" stroke="#0D9488" stroke-width="4" />
+  <!-- Trees -->
+  <g fill="#0D9488">
+    <circle cx="150" cy="250" r="30" />
+    <rect x="145" y="260" width="10" height="30" fill="#142B46" />
+    <circle cx="650" cy="250" r="30" />
+    <rect x="645" y="260" width="10" height="30" fill="#142B46" />
+  </g>
+</svg>

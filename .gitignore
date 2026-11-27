@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.db
+*.sqlite
+*.sqlite3
+AccessAble/db/demo_report.pdf
+AccessAble/ui/app_backup.py
+.streamlit/
+AccessAble/demo_report.pdf

@@ -1,0 +1,14 @@
+{
+  "mobility.ramp_available": "True",
+  "mobility.elevator_missing": "False",
+  "visual.contrast_good": "True",
+  "visual.lighting_insufficient": "False",
+  "hearing.sound_amplification": "True",
+  "hearing.sign_language_interpreter": "False",
+  "cognitive.signs_clear": "True",
+  "cognitive.instructions_simple": "True",
+  "emergency.shelter_provided": "True",
+  "emergency.exit_sign_lit": "True",
+  "digital.web_accessible": "True",
+  "digital.alternative_text": "True"
+}
