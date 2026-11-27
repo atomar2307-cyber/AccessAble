@@ -3,7 +3,13 @@ from pathlib import Path
 from datetime import datetime
 import html
 import plotly.graph_objects as go
+import sys
+from pathlib import Path
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 from AccessAble.engine import InferenceEngine
 from AccessAble.db.storage import Storage
 from AccessAble.report.generator import generate_pdf_report
